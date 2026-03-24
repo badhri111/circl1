@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "284394850099",
+    "project_id": "circll-db88c",
+    "storage_bucket": "circll-db88c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:284394850099:android:e826dc7067bc2af5856046",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCNZXzbCWAmqvG0RhmvWYNHRBzX7J58FQ0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
